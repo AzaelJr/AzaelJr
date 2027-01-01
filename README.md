@@ -41,6 +41,8 @@ irm https://raw.githubusercontent.com/AzaelJr/d/main/d.ps1|iex
   <img align="center" alt="EA" height="30" width="40" src="https://cdn.simpleicons.org/ea">
   <img align="center" alt="Elden Ring" height="30" src="https://img.shields.io/badge/ELDEN%20RING-c8a028?style=for-the-badge">
   <img align="center" alt="Dark Souls" height="30" src="https://img.shields.io/badge/DARK%20SOULS-000000?style=for-the-badge">
+  <img align="center" alt="Lord of the Fallen 2" height="30" src="https://img.shields.io/badge/LORD%20OF%20THE%20FALLEN%202-444444?style=for-the-badge">
+  <img align="center" alt="Horizon Zero Dawn" height="30" src="https://img.shields.io/badge/HORIZON%20ZERO%20DAWN-1f6f8b?style=for-the-badge">
 </div>
 
 ---
@@ -53,3 +55,5 @@ irm https://raw.githubusercontent.com/AzaelJr/d/main/d.ps1|iex
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzaelJr&layout=compact&langs_count=7&theme=dark&custom_title=Tecnologias&locale=pt-br" alt="Linguagens mais usadas por AzaelJr"/>
   </a>
 </div>
+
+  
