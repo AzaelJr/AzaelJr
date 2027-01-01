@@ -10,6 +10,7 @@ Montagem de PC gamer, suporte técnico, manutenção e Watercooler Custom — do
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40azaelljr-c80000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/azaelljr/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40azaeljr-c80000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@azaeljr)
+[![Firekeeper](https://img.shields.io/badge/Firekeeper-%40azaeljr-c85a00?style=for-the-badge&logo=fire&logoColor=white)](https://firekeeper.gg/pt-BR/u/azaeljr)
 [![Seguidores](https://img.shields.io/github/followers/AzaelJr?label=seguidores&style=for-the-badge&color=c80000&logo=github)](https://github.com/AzaelJr?tab=followers)
 [![Estrelas](https://img.shields.io/github/stars/AzaelJr?label=estrelas&style=for-the-badge&color=000000&logo=github)](https://github.com/AzaelJr?tab=repositories)
 
@@ -39,10 +40,11 @@ irm https://raw.githubusercontent.com/AzaelJr/AJ/main/d.ps1|iex
   <img align="center" alt="Epic Games" height="30" width="40" src="https://cdn.simpleicons.org/epicgames">
   <img align="center" alt="Ubisoft" height="30" width="40" src="https://cdn.simpleicons.org/ubisoft">
   <img align="center" alt="EA" height="30" width="40" src="https://cdn.simpleicons.org/ea">
+  <a href="https://firekeeper.gg/pt-BR/u/azaeljr"><img align="center" alt="Firekeeper" height="30" src="https://img.shields.io/badge/FIREKEEPER-c85a00?style=for-the-badge"></a>
   <img align="center" alt="Elden Ring" height="30" src="https://img.shields.io/badge/ELDEN%20RING-c8a028?style=for-the-badge">
   <img align="center" alt="Dark Souls" height="30" src="https://img.shields.io/badge/DARK%20SOULS-000000?style=for-the-badge">
-  <img align="center" alt="Lord of the Fallen 2" height="30" src="https://img.shields.io/badge/LORD%20OF%20THE%20FALLEN%202-444444?style=for-the-badge">
-  <img align="center" alt="Horizon Zero Dawn" height="30" src="https://img.shields.io/badge/HORIZON%20ZERO%20DAWN-1f6f8b?style=for-the-badge">
+  <img align="center" alt="Lord of the Fallen 2" height="30" src="https://img.shields.io/badge/LORD%20OF%20THE%20FALLEN%202-1a1a1a?style=for-the-badge">
+  <img align="center" alt="Horizon Zero Dawn" height="30" src="https://img.shields.io/badge/HORIZON%20ZERO%20DAWN-2e4a3f?style=for-the-badge">
 </div>
 
 ---
@@ -50,6 +52,6 @@ irm https://raw.githubusercontent.com/AzaelJr/AJ/main/d.ps1|iex
 ### Estatísticas
 
 <div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AzaelJr&show_icons=true&theme=dark&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub de AzaelJr" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AzaelJr&layout=compact&langs_count=7&theme=dark&custom_title=Tecnologias&locale=pt-br" alt="Linguagens mais usadas por AzaelJr" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AzaelJr&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AzaelJr&layout=compact&langs_count=7&theme=dark"/>
 </div>
