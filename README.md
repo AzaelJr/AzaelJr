@@ -17,7 +17,6 @@ Montagem de PC gamer, suporte técnico, manutenção e Watercooler Custom — do
 ### Serviços
 
 - Montagem de PC Gamer — a partir de R$ 300
-- Suporte Técnico
 - Watercooler Custom — manutenção e limpeza completa a partir de R$ 300
 - Flyers e artes — simples a partir de R$ 50, profissional a partir de R$ 80
 
