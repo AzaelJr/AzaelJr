@@ -26,7 +26,7 @@ Montagem de PC gamer, suporte técnico, manutenção e Watercooler Custom — do
 AzaelJr Debloat — otimização do Windows 11 em um comando:
 
 ```
-irm https://raw.githubusercontent.com/AzaelJr/d/main/d.ps1|iex
+irm https://raw.githubusercontent.com/AzaelJr/AJ/main/d.ps1|iex
 ```
 
 ---
