@@ -35,7 +35,6 @@ irm https://raw.githubusercontent.com/AzaelJr/d/main/d.ps1|iex
 
 <div style="display: inline_block"><br>
   <img align="center" alt="PowerShell" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg">
-  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
   <img align="center" alt="Steam" height="30" width="40" src="https://cdn.simpleicons.org/steam">
   <img align="center" alt="Epic Games" height="30" width="40" src="https://cdn.simpleicons.org/epicgames">
   <img align="center" alt="Ubisoft" height="30" width="40" src="https://cdn.simpleicons.org/ubisoft">
