@@ -40,6 +40,7 @@ irm https://raw.githubusercontent.com/AzaelJr/d/main/d.ps1|iex
   <img align="center" alt="Epic Games" height="30" width="40" src="https://cdn.simpleicons.org/epicgames">
   <img align="center" alt="Ubisoft" height="30" width="40" src="https://cdn.simpleicons.org/ubisoft">
   <img align="center" alt="EA" height="30" width="40" src="https://cdn.simpleicons.org/ea">
+  <img align="center" alt="Elden Ring" height="30" src="https://img.shields.io/badge/ELDEN%20RING-c8a028?style=for-the-badge">
 </div>
 
 ---
