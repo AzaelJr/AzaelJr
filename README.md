@@ -21,12 +21,28 @@ Técnico em Jacobina/BA. Montagem de PC gamer, suporte técnico, manutenção e 
 
 ### Projetos
 
-- [AzaelJr Debloat](https://github.com/AzaelJr/azaeljr-debloat) — otimização conservadora do Windows 11 em um comando
-- [Controle de Gastos Desktop](https://github.com/AzaelJr/controle-de-gastos-desktop) — app desktop de controle de gastos
+- [AzaelJr Debloat](https://github.com/AzaelJr/d) — otimização do Windows 11 em um comando: `irm https://raw.githubusercontent.com/AzaelJr/d/main/d.ps1|iex`
+
+---
+
+### Ferramentas
+
+<div style="display: inline_block"><br>
+  <img align="center" alt="Windows" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg">
+  <img align="center" alt="PowerShell" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg">
+  <img align="center" alt="GitHub" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
+  <img align="center" alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="CSS3" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
+</div>
 
 ---
 
 ### Estatísticas
 
-<img height="200px" alt="GitHub Stats" title="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=AzaelJr&show_icons=true&theme=dark&include_all_commits=true&locale=pt-br"/>
-<img height="200px" alt="Tecnologias" title="Tecnologias" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzaelJr&theme=dark&layout=compact&custom_title=Tecnologias&langs_count=7&locale=pt-br"/>
+<div>
+  <a href="https://github.com/AzaelJr">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AzaelJr&show_icons=true&theme=dark&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub de AzaelJr"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzaelJr&layout=compact&langs_count=7&theme=dark&custom_title=Tecnologias&locale=pt-br" alt="Linguagens mais usadas por AzaelJr"/>
+  </a>
+</div>
