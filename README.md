@@ -31,12 +31,15 @@ irm https://raw.githubusercontent.com/AzaelJr/d/main/d.ps1|iex
 ### Ferramentas
 
 <div style="display: inline_block"><br>
-  <img align="center" alt="Windows" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg">
   <img align="center" alt="PowerShell" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg">
   <img align="center" alt="GitHub" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
   <img align="center" alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="CSS3" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
+  <img align="center" alt="Steam" height="30" width="40" src="https://cdn.simpleicons.org/steam">
+  <img align="center" alt="Epic Games" height="30" width="40" src="https://cdn.simpleicons.org/epicgames">
+  <img align="center" alt="Ubisoft" height="30" width="40" src="https://cdn.simpleicons.org/ubisoft">
+  <img align="center" alt="EA" height="30" width="40" src="https://cdn.simpleicons.org/ea">
 </div>
 
 ---
