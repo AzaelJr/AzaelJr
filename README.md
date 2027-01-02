@@ -8,6 +8,7 @@ Técnico em Jacobina/BA.
 
 Montagem de PC gamer, suporte técnico, manutenção e Watercooler Custom — do orçamento à entrega, sem inventar preço nem prazo.
 
+[![Facebook](https://img.shields.io/badge/Facebook-%40AzaelJr-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/AzaelJr/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40azaelljr-c80000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/azaelljr/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40azaeljr-c80000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@azaeljr)
 [![Twitch](https://img.shields.io/badge/Twitch-%40AzaelLJr-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/AzaelLJr)
