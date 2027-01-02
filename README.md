@@ -11,6 +11,7 @@ Montagem de PC gamer, suporte técnico, manutenção e Watercooler Custom — do
 [![Instagram](https://img.shields.io/badge/Instagram-%40azaelljr-c80000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/azaelljr/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40azaeljr-c80000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@azaeljr)
 [![Firekeeper](https://img.shields.io/badge/Firekeeper-%40azaeljr-c85a00?style=for-the-badge&logo=fire&logoColor=white)](https://firekeeper.gg/pt-BR/u/azaeljr)
+[![Your Gamer Profile](https://img.shields.io/badge/YGP-%40AzaelJr-7b2ff7?style=for-the-badge)](https://ygp.gg/AzaelJr)
 [![Seguidores](https://img.shields.io/github/followers/AzaelJr?label=seguidores&style=for-the-badge&color=c80000&logo=github)](https://github.com/AzaelJr?tab=followers)
 [![Estrelas](https://img.shields.io/github/stars/AzaelJr?label=estrelas&style=for-the-badge&color=000000&logo=github)](https://github.com/AzaelJr?tab=repositories)
 
